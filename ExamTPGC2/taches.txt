@@ -1,0 +1,1 @@
+3-évaluation des performences des modéles à l'aide de métrique appropriées(accuracy,precision,rappel,f1-score,etc.).
